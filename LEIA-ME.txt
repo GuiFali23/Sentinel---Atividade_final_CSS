@@ -1,0 +1,38 @@
+SENTINEL — PROJETO COMPLETO
+
+Estrutura:
+- index.html
+- solucoes.html
+- sobre.html
+- central.html
+- inteligencia.html
+- galeria.html
+- carreiras.html
+- contato.html
+- css/style.css
+- img/LEIA-ME.txt
+
+Como executar:
+1. Extraia a pasta Sentinel_Projeto_Completo.
+2. Abra index.html no navegador ou utilize a extensão Live Server no VS Code.
+3. Navegue entre as páginas pelo menu superior.
+
+Identidade visual:
+- Tema escuro com vermelho como cor principal.
+- Fundo preto/grafite, painéis escuros, textos claros e detalhes em vermelho.
+- Layout responsivo para desktop, tablet e celular.
+- A mesma navegação e rodapé são utilizados em todas as páginas.
+
+Tecnologias:
+- HTML5 e CSS3.
+- Não utiliza JavaScript.
+- O menu mobile utiliza checkbox e CSS.
+- Google Fonts é carregado por CDN; sem conexão, serão utilizadas fontes alternativas.
+
+Observações:
+- A Galeria possui nove espaços reservados, sem imagens, conforme solicitado.
+- Os indicadores da Central são fictícios e demonstrativos.
+- As vagas de Carreiras são demonstrativas e não representam processos seletivos reais.
+- O formulário de Contato possui validação nativa, mas não envia nem armazena dados sem back-end.
+- O WhatsApp está com link genérico wa.me; substitua pelo número oficial.
+- E-mail e telefone da página Contato são demonstrativos e devem ser substituídos antes de publicar.
